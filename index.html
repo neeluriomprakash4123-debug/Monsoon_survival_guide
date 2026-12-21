@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navigating the Rains — Monsoon Survival &amp; Resilience Portal</title>
+  <meta name="description" content="Interactive research portal and monsoon survival guide covering atmospheric science, Andhra Pradesh Cyclone Montha &amp; Ditwah case studies, district hazards, and a low-cost household survival kit builder." />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#overview">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/>
+            <path d="M8 19v2"/><path d="M12 17v4"/><path d="M16 19v2"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Navigating the Rains</strong>
+          <span>Monsoon Resilience &amp; Survival Portal</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#science">Science &amp; Hazards</a></li>
+        <li><a href="#case-studies">AP Case Studies</a></li>
+        <li><a href="#survival-kit">Survival Kit Lab</a></li>
+        <li><a href="#survival-guide">Action Guide</a></li>
+        <li><a href="#credits">Team &amp; Credits</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">
+          <span id="theme-label">Dark Mode</span>
+        </button>
+        <button class="icon-btn" id="print-btn" type="button" title="Print Emergency Summary">
+          Print Guide
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Stage 1: Hero & Overview -->
+    <section class="hero" id="overview">
+      <div class="rain-overlay" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Experiential Learning &amp; Climate Resilience Research</span>
+          <h1>Navigating the Rains: A Survival Guide for the Monsoon Season</h1>
+          <p class="hero-subtitle">
+            Bridging meteorological science, district-level impact evidence from Cyclones <strong>Montha</strong> and <strong>Ditwah (2025)</strong> in Andhra Pradesh, and an actionable, low-cost household survival kit.
+          </p>
+
+          <div class="hero-cta-row">
+            <a class="btn btn-amber" href="#survival-kit">Launch Survival Kit Builder</a>
+            <a class="btn btn-primary" href="#survival-guide">Emergency Triage Guide</a>
+            <a class="btn btn-ghost-light" href="#case-studies">Explore AP Case Studies</a>
+          </div>
+
+          <div class="keyword-pills" id="keyword-pills"></div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Research and Readiness Snapshot">
+          <div class="panel-header">
+            <h2>Field Evidence &amp; Readiness Snapshot</h2>
+            <span class="live-badge">Woxsen University • B.Tech</span>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <span class="kpi-value">5 Districts</span>
+              <span class="kpi-label">East Godavari, Krishna, Prakasam, Guntur, Nellore</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-value">24–72 hr</span>
+              <span class="kpi-label">Documented power outage window during cyclones</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-value">2 Cases</span>
+              <span class="kpi-label">Montha (Coastal) vs. Ditwah (Interior) 2025</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-value">11 Modules</span>
+              <span class="kpi-label">Low-cost portable monsoon survival kit items</span>
+            </div>
+          </div>
+
+          <div class="readiness-mini">
+            <div class="readiness-mini-top">
+              <strong>Your Household Survival Kit Readiness</strong>
+              <span id="hero-readiness-pct">0%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="hero-readiness-bar"></div>
+            </div>
+            <small style="display:block;margin-top:8px;color:#94a3b8;">
+              Interactive checklist persists locally in your browser — zero server required.
+            </small>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Stage 2: Monsoon Science, Severity Chart & Vulnerabilities -->
+    <section class="section section-alt" id="science">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">Stage 1 • Scientific Basis &amp; Hazard Analytics</span>
+            <h2>Atmospheric Mechanisms &amp; Severity of Monsoon Hazards</h2>
+            <p class="section-desc">
+              Explore seasonal wind reversal mechanics alongside the empirical severity profile derived from field and district assessments.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <!-- Atmospheric Simulator -->
+          <div class="card">
+            <h3>Interactive Seasonal Wind Reversal</h3>
+            <div class="tab-bar" role="tablist" aria-label="Monsoon Season Mode">
+              <button class="tab-btn active" type="button" data-atmo="summer" role="tab" aria-selected="true">Summer Monsoon (Onset)</button>
+              <button class="tab-btn" type="button" data-atmo="winter" role="tab" aria-selected="false">Winter Reversal (Retreat)</button>
+            </div>
+
+            <div class="sim-visual" id="atmo-visual">
+              <svg id="atmo-svg" viewBox="0 0 460 150" style="width:100%;height:auto;display:block;" role="img" aria-label="Monsoon wind reversal schematic">
+                <!-- Populated dynamically by js/app.js -->
+              </svg>
+            </div>
+
+            <div id="atmo-details"></div>
+
+            <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border);">
+              <strong style="font-size:0.88rem;">Key Atmospheric Drivers:</strong>
+              <ul style="margin:6px 0 0;padding-left:18px;font-size:0.88rem;color:var(--text-muted);">
+                <li>Inter-Tropical Convergence Zone (ITCZ) seasonal migration</li>
+                <li>Sea surface temperature anomalies &amp; El Niño / La Niña (ENSO) shifts</li>
+                <li>Jet stream positioning &amp; mountain-range orographic lifting</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Interactive Severity Chart -->
+          <div class="card">
+            <h3>Severity of Major Monsoon Problems</h3>
+            <p style="font-size:0.88rem;color:var(--text-muted);margin-top:0;">
+              Relative severity scale (0–100) from the project evaluation. Click any hazard bar to inspect case-study evidence.
+            </p>
+            <div class="chart-bars" id="severity-chart"></div>
+            <div class="chart-detail-box" id="severity-detail"></div>
+          </div>
+        </div>
+
+        <!-- Vulnerability Matrix -->
+        <div class="card" style="margin-top:24px;">
+          <h3>Multi-Dimensional Vulnerability Analysis</h3>
+          <div class="tab-bar" role="tablist" aria-label="Vulnerability Dimensions">
+            <button class="tab-btn active" type="button" data-vuln="geographic">Geographic</button>
+            <button class="tab-btn" type="button" data-vuln="socioeconomic">Socioeconomic</button>
+            <button class="tab-btn" type="button" data-vuln="institutional">Institutional</button>
+          </div>
+          <div id="vuln-panel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stage 3: Andhra Pradesh Case Studies -->
+    <section class="section" id="case-studies">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">Stage 2 • Empirical Case Studies (2025)</span>
+            <h2>Andhra Pradesh: Cyclone Montha vs. Cyclone Ditwah</h2>
+            <p class="section-desc">
+              Field and district-level evidence proves that coastal deltaic flooding and interior runoff isolation require tailored survival strategies.
+            </p>
+          </div>
+        </div>
+
+        <!-- 5-District Interactive Selector -->
+        <div class="card" style="margin-bottom:24px;">
+          <h3>District-Level Impact Explorer (Andhra Pradesh)</h3>
+          <p style="font-size:0.88rem;color:var(--text-muted);margin-top:0;">
+            Select a studied district to review its vulnerability pattern, infrastructure stress, and 24–72 hr outage profile.
+          </p>
+          <div class="district-selector" id="district-selector"></div>
+          <div id="district-detail"></div>
+        </div>
+
+        <!-- Side by Side Case Studies -->
+        <div class="grid-2" id="case-comparison-cards" style="margin-bottom:24px;"></div>
+
+        <!-- Comparative Table -->
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Analytical Dimension</th>
+                <th>Montha (Coastal &amp; Deltaic AP)</th>
+                <th>Ditwah / Ditwa (Interior AP)</th>
+              </tr>
+            </thead>
+            <tbody id="comparative-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stage 4: Interactive Survival Kit Builder & Prototype Lab -->
+    <section class="section section-alt" id="survival-kit">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">Stage 3 • Prototype Lab &amp; Household Configurator</span>
+            <h2>Interactive Monsoon Survival Kit Builder</h2>
+            <p class="section-desc">
+              Check off essential items packed in your waterproof pouch. Your progress saves automatically in local browser storage.
+            </p>
+          </div>
+          <div style="display:flex;gap:10px;align-items:center;">
+            <button class="btn btn-outline" id="reset-kit-btn" type="button">Reset Checklist</button>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:24px;">
+          <div class="kit-controls">
+            <div class="tab-bar" style="margin-bottom:0;" id="kit-filters">
+              <button class="tab-btn active" type="button" data-filter="all">All Items</button>
+              <button class="tab-btn" type="button" data-filter="first-aid">First Aid</button>
+              <button class="tab-btn" type="button" data-filter="waterproofing">Waterproofing</button>
+              <button class="tab-btn" type="button" data-filter="power-food">Power &amp; Food</button>
+              <button class="tab-btn" type="button" data-filter="mobility">Mobility</button>
+              <button class="tab-btn" type="button" data-filter="hygiene">Hygiene</button>
+            </div>
+            <div style="font-weight:700;font-size:0.95rem;">
+              Packed: <span id="kit-count-label" style="color:var(--primary);">0 / 0</span>
+            </div>
+          </div>
+
+          <div class="progress-track" style="margin-bottom:18px;background:var(--surface-alt);">
+            <div class="progress-fill" id="kit-progress-bar"></div>
+          </div>
+
+          <div class="kit-list" id="kit-list"></div>
+
+          <form class="custom-item-form" id="custom-item-form">
+            <input type="text" id="custom-item-input" placeholder="Add household-specific item (e.g., infant formula, chronic medicines, power bank)..." maxlength="80" />
+            <button class="btn btn-primary" type="submit">Add to Kit</button>
+          </form>
+        </div>
+
+        <!-- Prototype Evaluation & Evidence Matrix -->
+        <div class="grid-4" id="evaluation-cards" style="margin-bottom:24px;"></div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Observed Problem</th>
+                <th>Evidence from Case Study</th>
+                <th>Survival Kit / Guide Response</th>
+              </tr>
+            </thead>
+            <tbody id="evidence-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stage 5: 5-Pillar Survival Action Guide & Emergency Triage -->
+    <section class="section" id="survival-guide">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">Stage 4 • Actionable Survival Framework</span>
+            <h2>5-Pillar Resilience Guide &amp; Emergency Triage</h2>
+            <p class="section-desc">
+              Practical survival protocols before, during, and after extreme monsoon rainfall.
+            </p>
+          </div>
+        </div>
+
+        <!-- Emergency Triage -->
+        <div class="card" style="margin-bottom:28px;">
+          <h3>Live Situation Triage: What Are You Facing Right Now?</h3>
+          <div class="triage-grid" style="margin-top:16px;">
+            <div id="triage-buttons"></div>
+            <div id="triage-panel"></div>
+          </div>
+        </div>
+
+        <!-- 5 Pillars -->
+        <div class="grid-3" id="pillars-grid"></div>
+      </div>
+    </section>
+
+    <!-- Academic Credits & GitHub Portability -->
+    <section class="section section-alt" id="credits">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">Academic Attribution</span>
+            <h2>Project Team &amp; Supervision</h2>
+          </div>
+        </div>
+
+        <article class="card" style="max-width:720px;">
+          <h3>Project Attribution</h3>
+          <p style="margin-top:0;color:var(--text-muted);" id="institution-meta"></p>
+          <div id="team-list" style="display:grid;gap:10px;margin-bottom:14px;"></div>
+          <div id="supervisor-box" style="padding:12px 14px;background:var(--surface-alt);border-radius:var(--radius-sm);border-left:4px solid var(--primary);"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <h3>Navigating the Rains</h3>
+          <p style="max-width:56ch;">
+            An independent, zero-dependency static web portal translating monsoon climate research and Andhra Pradesh cyclone case studies into practical household resilience.
+          </p>
+        </div>
+        <div>
+          <h4>GitHub Pages &amp; Localhost Ready</h4>
+          <p style="font-size:0.9rem;">
+            All routes use relative paths (<code>./</code>) and hash navigation (<code>#</code>) with zero backend or build tools required — deploy directly from any GitHub repository root or run locally via Python/HTTP server.
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Woxsen University • School of Technology • B.Tech Experiential Learning Project (11-12-25)</span>
+        <span>Built as a standalone static web application</span>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="./js/data.js"></script>
+  <script defer src="./js/app.js"></script>
+</body>
+</html>
